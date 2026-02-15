@@ -1,0 +1,1662 @@
+ Title,Date,Duration,Exercise,Superset id,Weight,Reps,Distance,Time,Set Type
+push,2025-11-10 07:47:17,01:05:14,Bench Press,,30.0,12,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Bench Press,,60.0,11,,,TOP_SET
+push,2025-11-10 07:47:17,01:05:14,Bench Press,,57.5,6,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Bench Press,,57.5,9,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Bench Press,,57.5,7,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Dumbbell Incline Bench Press,,10.0,12,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Dumbbell Incline Bench Press,,20.0,9,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Dumbbell Incline Bench Press,,20.0,8,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Dumbbell Incline Bench Press,,20.0,11,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Standing Fly,,5.0,15,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Standing Fly,,10.0,13,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Standing Fly,,10.0,10,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Standing Fly,,10.0,10,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lever Military Press,,15.0,14,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Lever Military Press,,30.0,7,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lever Military Press,,30.0,8,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lever Military Press,,30.0,5,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lateral Raise,,5.0,12,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Lateral Raise,,7.5,12,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lateral Raise,,7.5,10,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lateral Raise,,7.5,14,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Triceps Pushdown,,10.0,12,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Triceps Pushdown,,20.0,10,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Triceps Pushdown,,20.0,15,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Cable Triceps Pushdown,,20.0,13,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lying Triceps Extension,,7.5,14,,,WARMUP_SET
+push,2025-11-10 07:47:17,01:05:14,Lying Triceps Extension,,15.0,9,,,TOP_SET
+push,2025-11-10 07:47:17,01:05:14,Lying Triceps Extension,,15.0,8,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lying Triceps Extension,,15.0,8,,,NORMAL_SET
+push,2025-11-10 07:47:17,01:05:14,Lying Triceps Extension,,15.0,8,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Bent Over Row,,25.0,14,,,WARMUP_SET
+pull,2025-11-12 07:54:14,00:56:24,Bent Over Row,,50.0,8,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Bent Over Row,,50.0,8,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Bent Over Row,,50.0,5,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Wide-Grip Lat Pulldown,,20.0,13,,,WARMUP_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Wide-Grip Lat Pulldown,,40.0,9,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Wide-Grip Lat Pulldown,,40.0,11,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Wide-Grip Lat Pulldown,,40.0,9,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Wide-Grip Lat Pulldown,,40.0,10,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Lever Seated Row,,20.0,14,,,WARMUP_SET
+pull,2025-11-12 07:54:14,00:56:24,Lever Seated Row,,42.5,9,,,TOP_SET
+pull,2025-11-12 07:54:14,00:56:24,Lever Seated Row,,40.0,10,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Lever Seated Row,,40.0,10,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Standing Face Pull (with Rope),,7.5,13,,,WARMUP_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Standing Face Pull (with Rope),,15.0,14,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Standing Face Pull (with Rope),,15.0,15,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Standing Face Pull (with Rope),,15.0,14,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Cable Standing Face Pull (with Rope),,15.0,13,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Barbell Curl,,10.0,13,,,WARMUP_SET
+pull,2025-11-12 07:54:14,00:56:24,Barbell Curl,,20.0,12,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Barbell Curl,,20.0,12,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Barbell Curl,,20.0,10,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Hammer Curl,,5.0,15,,,WARMUP_SET
+pull,2025-11-12 07:54:14,00:56:24,Hammer Curl,,10.0,10,,,TOP_SET
+pull,2025-11-12 07:54:14,00:56:24,Hammer Curl,,10.0,10,,,NORMAL_SET
+pull,2025-11-12 07:54:14,00:56:24,Hammer Curl,,10.0,11,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Full Squat,,30.0,13,,,WARMUP_SET
+legs,2025-11-14 18:05:48,00:53:55,Full Squat,,57.5,8,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Full Squat,,57.5,8,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Full Squat,,57.5,7,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Full Squat,,57.5,7,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Leg Press,,52.5,14,,,WARMUP_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Leg Press,,105.0,8,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Leg Press,,105.0,8,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Leg Press,,105.0,11,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Leg Press,,105.0,8,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Romanian Deadlift,,25.0,14,,,WARMUP_SET
+legs,2025-11-14 18:05:48,00:53:55,Romanian Deadlift,,52.5,9,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Romanian Deadlift,,52.5,9,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Romanian Deadlift,,52.5,7,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Leg Extension,,15.0,14,,,WARMUP_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Leg Extension,,32.5,11,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Leg Extension,,32.5,10,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Leg Extension,,32.5,14,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Leg Extension,,32.5,10,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Lying Leg Curl,,12.5,13,,,WARMUP_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Lying Leg Curl,,25.0,11,,,TOP_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Lying Leg Curl,,25.0,12,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Lying Leg Curl,,25.0,11,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Calf Raise,,20.0,14,,,WARMUP_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Calf Raise,,42.5,12,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Calf Raise,,42.5,17,,,NORMAL_SET
+legs,2025-11-14 18:05:48,00:53:55,Lever Seated Calf Raise,,42.5,15,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Bench Press,,30.0,15,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Bench Press,,57.5,12,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Bench Press,,57.5,7,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Bench Press,,57.5,6,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Dumbbell Incline Bench Press,,10.0,13,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Dumbbell Incline Bench Press,,20.0,12,,,TOP_SET
+push,2025-11-15 08:03:15,01:26:05,Dumbbell Incline Bench Press,,20.0,11,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Dumbbell Incline Bench Press,,20.0,8,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Standing Fly,,5.0,13,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Standing Fly,,10.0,12,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Standing Fly,,10.0,15,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Standing Fly,,10.0,14,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Standing Fly,,10.0,10,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lever Military Press,,15.0,15,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Lever Military Press,,30.0,7,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lever Military Press,,30.0,8,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lever Military Press,,30.0,5,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Lateral Raise,,7.5,11,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lateral Raise,,7.5,15,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lateral Raise,,7.5,14,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lateral Raise,,7.5,8,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Triceps Pushdown,,10.0,12,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Triceps Pushdown,,20.0,10,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Triceps Pushdown,,20.0,12,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Cable Triceps Pushdown,,20.0,14,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lying Triceps Extension,,7.5,13,,,WARMUP_SET
+push,2025-11-15 08:03:15,01:26:05,Lying Triceps Extension,,15.0,12,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lying Triceps Extension,,15.0,9,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lying Triceps Extension,,15.0,10,,,NORMAL_SET
+push,2025-11-15 08:03:15,01:26:05,Lying Triceps Extension,,15.0,9,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Bent Over Row,,25.0,15,,,WARMUP_SET
+pull,2025-11-17 08:06:06,01:32:27,Bent Over Row,,50.0,6,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Bent Over Row,,50.0,6,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Bent Over Row,,50.0,5,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Wide-Grip Lat Pulldown,,20.0,14,,,WARMUP_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Wide-Grip Lat Pulldown,,40.0,9,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Wide-Grip Lat Pulldown,,40.0,12,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Wide-Grip Lat Pulldown,,40.0,10,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Lever Seated Row,,20.0,13,,,WARMUP_SET
+pull,2025-11-17 08:06:06,01:32:27,Lever Seated Row,,37.5,11,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Lever Seated Row,,37.5,8,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Lever Seated Row,,37.5,10,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Standing Face Pull (with Rope),,7.5,12,,,WARMUP_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Standing Face Pull (with Rope),,15.0,12,,,TOP_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Standing Face Pull (with Rope),,15.0,13,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Cable Standing Face Pull (with Rope),,15.0,12,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Barbell Curl,,10.0,15,,,WARMUP_SET
+pull,2025-11-17 08:06:06,01:32:27,Barbell Curl,,20.0,11,,,TOP_SET
+pull,2025-11-17 08:06:06,01:32:27,Barbell Curl,,20.0,9,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Barbell Curl,,20.0,10,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Hammer Curl,,5.0,15,,,WARMUP_SET
+pull,2025-11-17 08:06:06,01:32:27,Hammer Curl,,10.0,11,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Hammer Curl,,10.0,12,,,NORMAL_SET
+pull,2025-11-17 08:06:06,01:32:27,Hammer Curl,,10.0,11,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Bench Press,,30.0,13,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Bench Press,,65.0,10,,,TOP_SET
+push,2025-11-17 19:42:45,01:21:09,Bench Press,,62.5,6,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Bench Press,,62.5,10,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Dumbbell Incline Bench Press,,10.0,12,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Dumbbell Incline Bench Press,,20.0,11,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Dumbbell Incline Bench Press,,20.0,12,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Dumbbell Incline Bench Press,,20.0,8,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Dumbbell Incline Bench Press,,20.0,6,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Standing Fly,,5.0,12,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Standing Fly,,12.5,10,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Standing Fly,,12.5,15,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Standing Fly,,12.5,10,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lever Military Press,,15.0,13,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Lever Military Press,,32.5,10,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lever Military Press,,32.5,6,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lever Military Press,,32.5,8,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lever Military Press,,32.5,8,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lateral Raise,,5.0,14,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Lateral Raise,,7.5,11,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lateral Raise,,7.5,12,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lateral Raise,,7.5,10,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Triceps Pushdown,,10.0,13,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Triceps Pushdown,,20.0,15,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Triceps Pushdown,,20.0,12,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Triceps Pushdown,,20.0,9,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Cable Triceps Pushdown,,20.0,8,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lying Triceps Extension,,7.5,12,,,WARMUP_SET
+push,2025-11-17 19:42:45,01:21:09,Lying Triceps Extension,,15.0,12,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lying Triceps Extension,,15.0,10,,,NORMAL_SET
+push,2025-11-17 19:42:45,01:21:09,Lying Triceps Extension,,15.0,8,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Bent Over Row,,25.0,15,,,WARMUP_SET
+pull,2025-11-19 17:56:04,01:05:23,Bent Over Row,,52.5,8,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Bent Over Row,,52.5,10,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Bent Over Row,,52.5,5,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Bent Over Row,,52.5,8,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Wide-Grip Lat Pulldown,,20.0,12,,,WARMUP_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Wide-Grip Lat Pulldown,,42.5,10,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Wide-Grip Lat Pulldown,,42.5,8,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Wide-Grip Lat Pulldown,,42.5,11,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Lever Seated Row,,20.0,14,,,WARMUP_SET
+pull,2025-11-19 17:56:04,01:05:23,Lever Seated Row,,42.5,9,,,TOP_SET
+pull,2025-11-19 17:56:04,01:05:23,Lever Seated Row,,40.0,9,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Lever Seated Row,,40.0,9,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Lever Seated Row,,40.0,10,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Standing Face Pull (with Rope),,7.5,12,,,WARMUP_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Standing Face Pull (with Rope),,15.0,15,,,TOP_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Standing Face Pull (with Rope),,15.0,12,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Cable Standing Face Pull (with Rope),,15.0,11,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Barbell Curl,,10.0,13,,,WARMUP_SET
+pull,2025-11-19 17:56:04,01:05:23,Barbell Curl,,22.5,10,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Barbell Curl,,22.5,11,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Barbell Curl,,22.5,11,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Barbell Curl,,22.5,9,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Hammer Curl,,5.0,12,,,WARMUP_SET
+pull,2025-11-19 17:56:04,01:05:23,Hammer Curl,,10.0,12,,,TOP_SET
+pull,2025-11-19 17:56:04,01:05:23,Hammer Curl,,10.0,12,,,NORMAL_SET
+pull,2025-11-19 17:56:04,01:05:23,Hammer Curl,,10.0,9,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Full Squat,,30.0,14,,,WARMUP_SET
+legs,2025-11-21 17:37:35,00:59:27,Full Squat,,65.0,5,,,TOP_SET
+legs,2025-11-21 17:37:35,00:59:27,Full Squat,,62.5,6,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Full Squat,,62.5,9,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Leg Press,,52.5,12,,,WARMUP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Leg Press,,110.0,12,,,TOP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Leg Press,,105.0,11,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Leg Press,,105.0,11,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Romanian Deadlift,,27.5,13,,,WARMUP_SET
+legs,2025-11-21 17:37:35,00:59:27,Romanian Deadlift,,57.5,8,,,TOP_SET
+legs,2025-11-21 17:37:35,00:59:27,Romanian Deadlift,,55.0,8,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Romanian Deadlift,,55.0,7,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Leg Extension,,15.0,14,,,WARMUP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Leg Extension,,35.0,15,,,TOP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Leg Extension,,32.5,11,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Leg Extension,,32.5,11,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Lying Leg Curl,,12.5,12,,,WARMUP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Lying Leg Curl,,25.0,10,,,TOP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Lying Leg Curl,,25.0,10,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Lying Leg Curl,,25.0,9,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Calf Raise,,22.5,15,,,WARMUP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Calf Raise,,47.5,16,,,TOP_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Calf Raise,,45.0,15,,,NORMAL_SET
+legs,2025-11-21 17:37:35,00:59:27,Lever Seated Calf Raise,,45.0,14,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Bench Press,,30.0,12,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Bench Press,,62.5,8,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Bench Press,,62.5,9,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Bench Press,,62.5,10,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Dumbbell Incline Bench Press,,10.0,14,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Dumbbell Incline Bench Press,,22.5,8,,,TOP_SET
+push,2025-11-22 07:42:12,01:15:21,Dumbbell Incline Bench Press,,22.5,10,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Dumbbell Incline Bench Press,,22.5,8,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Standing Fly,,5.0,14,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Standing Fly,,10.0,10,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Standing Fly,,10.0,12,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Standing Fly,,10.0,14,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lever Military Press,,17.5,15,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Lever Military Press,,35.0,10,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lever Military Press,,35.0,10,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lever Military Press,,35.0,6,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lever Military Press,,35.0,6,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lateral Raise,,5.0,15,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Lateral Raise,,7.5,14,,,TOP_SET
+push,2025-11-22 07:42:12,01:15:21,Lateral Raise,,7.5,14,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lateral Raise,,7.5,14,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Triceps Pushdown,,10.0,13,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Triceps Pushdown,,22.5,13,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Triceps Pushdown,,22.5,15,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Cable Triceps Pushdown,,22.5,11,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lying Triceps Extension,,10.0,12,,,WARMUP_SET
+push,2025-11-22 07:42:12,01:15:21,Lying Triceps Extension,,17.5,10,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lying Triceps Extension,,17.5,11,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lying Triceps Extension,,17.5,9,,,NORMAL_SET
+push,2025-11-22 07:42:12,01:15:21,Lying Triceps Extension,,17.5,9,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Bent Over Row,,27.5,15,,,WARMUP_SET
+pull,2025-11-24 17:35:08,01:02:26,Bent Over Row,,55.0,7,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Bent Over Row,,55.0,8,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Bent Over Row,,55.0,8,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Bent Over Row,,55.0,8,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Wide-Grip Lat Pulldown,,22.5,14,,,WARMUP_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Wide-Grip Lat Pulldown,,45.0,9,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Wide-Grip Lat Pulldown,,45.0,12,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Wide-Grip Lat Pulldown,,45.0,11,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Lever Seated Row,,20.0,15,,,WARMUP_SET
+pull,2025-11-24 17:35:08,01:02:26,Lever Seated Row,,42.5,11,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Lever Seated Row,,42.5,12,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Lever Seated Row,,42.5,10,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Standing Face Pull (with Rope),,10.0,13,,,WARMUP_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Standing Face Pull (with Rope),,17.5,12,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Standing Face Pull (with Rope),,17.5,14,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Standing Face Pull (with Rope),,17.5,11,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Cable Standing Face Pull (with Rope),,17.5,11,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Barbell Curl,,10.0,13,,,WARMUP_SET
+pull,2025-11-24 17:35:08,01:02:26,Barbell Curl,,22.5,9,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Barbell Curl,,22.5,9,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Barbell Curl,,22.5,10,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Hammer Curl,,5.0,12,,,WARMUP_SET
+pull,2025-11-24 17:35:08,01:02:26,Hammer Curl,,10.0,11,,,TOP_SET
+pull,2025-11-24 17:35:08,01:02:26,Hammer Curl,,10.0,12,,,NORMAL_SET
+pull,2025-11-24 17:35:08,01:02:26,Hammer Curl,,10.0,9,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Bench Press,,35.0,12,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Bench Press,,67.5,12,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Bench Press,,67.5,7,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Bench Press,,67.5,11,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Dumbbell Incline Bench Press,,10.0,15,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Dumbbell Incline Bench Press,,22.5,12,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Dumbbell Incline Bench Press,,22.5,8,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Dumbbell Incline Bench Press,,22.5,10,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Standing Fly,,5.0,15,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Standing Fly,,10.0,14,,,TOP_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Standing Fly,,10.0,14,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Standing Fly,,10.0,11,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Standing Fly,,10.0,11,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lever Military Press,,20.0,15,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Lever Military Press,,40.0,9,,,TOP_SET
+push,2025-11-24 18:31:25,01:05:09,Lever Military Press,,37.5,9,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lever Military Press,,37.5,8,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lever Military Press,,37.5,6,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lateral Raise,,5.0,14,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Lateral Raise,,10.0,13,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lateral Raise,,10.0,12,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lateral Raise,,10.0,12,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lateral Raise,,10.0,8,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Triceps Pushdown,,12.5,13,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Triceps Pushdown,,25.0,12,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Triceps Pushdown,,25.0,14,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Cable Triceps Pushdown,,25.0,9,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lying Triceps Extension,,10.0,13,,,WARMUP_SET
+push,2025-11-24 18:31:25,01:05:09,Lying Triceps Extension,,17.5,9,,,TOP_SET
+push,2025-11-24 18:31:25,01:05:09,Lying Triceps Extension,,17.5,8,,,NORMAL_SET
+push,2025-11-24 18:31:25,01:05:09,Lying Triceps Extension,,17.5,10,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Bent Over Row,,27.5,15,,,WARMUP_SET
+pull,2025-11-26 18:21:34,01:19:26,Bent Over Row,,57.5,10,,,TOP_SET
+pull,2025-11-26 18:21:34,01:19:26,Bent Over Row,,55.0,6,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Bent Over Row,,55.0,9,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Wide-Grip Lat Pulldown,,22.5,12,,,WARMUP_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Wide-Grip Lat Pulldown,,47.5,10,,,TOP_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Wide-Grip Lat Pulldown,,45.0,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Wide-Grip Lat Pulldown,,45.0,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Lever Seated Row,,22.5,13,,,WARMUP_SET
+pull,2025-11-26 18:21:34,01:19:26,Lever Seated Row,,45.0,9,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Lever Seated Row,,45.0,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Lever Seated Row,,45.0,7,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Standing Face Pull (with Rope),,10.0,15,,,WARMUP_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Standing Face Pull (with Rope),,17.5,13,,,TOP_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Standing Face Pull (with Rope),,17.5,13,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Standing Face Pull (with Rope),,17.5,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Cable Standing Face Pull (with Rope),,17.5,13,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Barbell Curl,,10.0,12,,,WARMUP_SET
+pull,2025-11-26 18:21:34,01:19:26,Barbell Curl,,22.5,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Barbell Curl,,22.5,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Barbell Curl,,22.5,8,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Hammer Curl,,5.0,15,,,WARMUP_SET
+pull,2025-11-26 18:21:34,01:19:26,Hammer Curl,,10.0,10,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Hammer Curl,,10.0,11,,,NORMAL_SET
+pull,2025-11-26 18:21:34,01:19:26,Hammer Curl,,10.0,10,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Full Squat,,35.0,15,,,WARMUP_SET
+legs,2025-11-28 17:48:53,01:16:16,Full Squat,,72.5,10,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Full Squat,,72.5,7,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Full Squat,,72.5,5,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Leg Press,,60.0,12,,,WARMUP_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Leg Press,,117.5,9,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Leg Press,,117.5,8,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Leg Press,,117.5,11,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Romanian Deadlift,,27.5,13,,,WARMUP_SET
+legs,2025-11-28 17:48:53,01:16:16,Romanian Deadlift,,55.0,10,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Romanian Deadlift,,55.0,8,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Romanian Deadlift,,55.0,8,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Leg Extension,,17.5,14,,,WARMUP_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Leg Extension,,35.0,14,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Leg Extension,,35.0,15,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Leg Extension,,35.0,14,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Lying Leg Curl,,15.0,13,,,WARMUP_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Lying Leg Curl,,27.5,10,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Lying Leg Curl,,27.5,11,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Lying Leg Curl,,27.5,11,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Calf Raise,,25.0,15,,,WARMUP_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Calf Raise,,47.5,15,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Calf Raise,,47.5,15,,,NORMAL_SET
+legs,2025-11-28 17:48:53,01:16:16,Lever Seated Calf Raise,,47.5,12,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Bench Press,,32.5,12,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Bench Press,,65.0,10,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Bench Press,,65.0,8,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Bench Press,,65.0,5,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Dumbbell Incline Bench Press,,10.0,14,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Dumbbell Incline Bench Press,,22.5,11,,,TOP_SET
+push,2025-11-29 17:54:43,01:28:51,Dumbbell Incline Bench Press,,22.5,8,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Dumbbell Incline Bench Press,,22.5,10,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Standing Fly,,5.0,15,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Standing Fly,,12.5,11,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Standing Fly,,12.5,15,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Standing Fly,,12.5,13,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Standing Fly,,12.5,13,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lever Military Press,,17.5,15,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Lever Military Press,,37.5,9,,,TOP_SET
+push,2025-11-29 17:54:43,01:28:51,Lever Military Press,,35.0,10,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lever Military Press,,35.0,7,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Lateral Raise,,10.0,12,,,TOP_SET
+push,2025-11-29 17:54:43,01:28:51,Lateral Raise,,10.0,11,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lateral Raise,,10.0,12,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Triceps Pushdown,,10.0,15,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Triceps Pushdown,,22.5,10,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Triceps Pushdown,,22.5,12,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Cable Triceps Pushdown,,22.5,10,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lying Triceps Extension,,10.0,14,,,WARMUP_SET
+push,2025-11-29 17:54:43,01:28:51,Lying Triceps Extension,,17.5,10,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lying Triceps Extension,,17.5,12,,,NORMAL_SET
+push,2025-11-29 17:54:43,01:28:51,Lying Triceps Extension,,17.5,9,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Bent Over Row,,27.5,15,,,WARMUP_SET
+pull,2025-12-01 19:00:33,01:02:05,Bent Over Row,,57.5,10,,,TOP_SET
+pull,2025-12-01 19:00:33,01:02:05,Bent Over Row,,55.0,9,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Bent Over Row,,55.0,8,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Wide-Grip Lat Pulldown,,22.5,12,,,WARMUP_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Wide-Grip Lat Pulldown,,45.0,10,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Wide-Grip Lat Pulldown,,45.0,9,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Wide-Grip Lat Pulldown,,45.0,9,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Lever Seated Row,,22.5,14,,,WARMUP_SET
+pull,2025-12-01 19:00:33,01:02:05,Lever Seated Row,,45.0,12,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Lever Seated Row,,45.0,11,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Lever Seated Row,,45.0,11,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Standing Face Pull (with Rope),,10.0,15,,,WARMUP_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Standing Face Pull (with Rope),,17.5,14,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Standing Face Pull (with Rope),,17.5,12,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Cable Standing Face Pull (with Rope),,17.5,12,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Barbell Curl,,10.0,13,,,WARMUP_SET
+pull,2025-12-01 19:00:33,01:02:05,Barbell Curl,,22.5,9,,,TOP_SET
+pull,2025-12-01 19:00:33,01:02:05,Barbell Curl,,22.5,10,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Barbell Curl,,22.5,11,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Hammer Curl,,5.0,14,,,WARMUP_SET
+pull,2025-12-01 19:00:33,01:02:05,Hammer Curl,,12.5,10,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Hammer Curl,,12.5,11,,,NORMAL_SET
+pull,2025-12-01 19:00:33,01:02:05,Hammer Curl,,12.5,9,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Bench Press,,35.0,13,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Bench Press,,72.5,12,,,TOP_SET
+push,2025-12-01 19:08:17,00:52:03,Bench Press,,70.0,6,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Bench Press,,70.0,11,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Bench Press,,70.0,4,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Dumbbell Incline Bench Press,,12.5,15,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Dumbbell Incline Bench Press,,25.0,11,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Dumbbell Incline Bench Press,,25.0,8,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Dumbbell Incline Bench Press,,25.0,9,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Standing Fly,,5.0,15,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Standing Fly,,12.5,10,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Standing Fly,,12.5,10,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Standing Fly,,12.5,13,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lever Military Press,,20.0,12,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Lever Military Press,,42.5,7,,,TOP_SET
+push,2025-12-01 19:08:17,00:52:03,Lever Military Press,,40.0,8,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lever Military Press,,40.0,5,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lateral Raise,,5.0,12,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Lateral Raise,,10.0,13,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lateral Raise,,10.0,14,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lateral Raise,,10.0,10,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lateral Raise,,10.0,12,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Triceps Pushdown,,12.5,15,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Triceps Pushdown,,25.0,14,,,TOP_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Triceps Pushdown,,25.0,12,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Cable Triceps Pushdown,,25.0,13,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lying Triceps Extension,,10.0,12,,,WARMUP_SET
+push,2025-12-01 19:08:17,00:52:03,Lying Triceps Extension,,20.0,9,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lying Triceps Extension,,20.0,8,,,NORMAL_SET
+push,2025-12-01 19:08:17,00:52:03,Lying Triceps Extension,,20.0,8,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Bent Over Row,,30.0,15,,,WARMUP_SET
+pull,2025-12-03 08:11:35,00:54:10,Bent Over Row,,57.5,10,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Bent Over Row,,57.5,6,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Bent Over Row,,57.5,6,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Bent Over Row,,57.5,6,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Wide-Grip Lat Pulldown,,25.0,15,,,WARMUP_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Wide-Grip Lat Pulldown,,50.0,9,,,TOP_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Wide-Grip Lat Pulldown,,47.5,12,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Wide-Grip Lat Pulldown,,47.5,8,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Lever Seated Row,,22.5,13,,,WARMUP_SET
+pull,2025-12-03 08:11:35,00:54:10,Lever Seated Row,,47.5,9,,,TOP_SET
+pull,2025-12-03 08:11:35,00:54:10,Lever Seated Row,,45.0,9,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Lever Seated Row,,45.0,7,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Lever Seated Row,,45.0,6,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Standing Face Pull (with Rope),,10.0,14,,,WARMUP_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Standing Face Pull (with Rope),,17.5,14,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Standing Face Pull (with Rope),,17.5,15,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Standing Face Pull (with Rope),,17.5,13,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Cable Standing Face Pull (with Rope),,17.5,13,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Barbell Curl,,12.5,15,,,WARMUP_SET
+pull,2025-12-03 08:11:35,00:54:10,Barbell Curl,,25.0,8,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Barbell Curl,,25.0,11,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Barbell Curl,,25.0,9,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Hammer Curl,,5.0,12,,,WARMUP_SET
+pull,2025-12-03 08:11:35,00:54:10,Hammer Curl,,12.5,10,,,TOP_SET
+pull,2025-12-03 08:11:35,00:54:10,Hammer Curl,,12.5,12,,,NORMAL_SET
+pull,2025-12-03 08:11:35,00:54:10,Hammer Curl,,12.5,11,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Full Squat,,35.0,13,,,WARMUP_SET
+legs,2025-12-05 07:48:43,01:07:36,Full Squat,,72.5,9,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Full Squat,,72.5,7,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Full Squat,,72.5,5,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Leg Press,,65.0,15,,,WARMUP_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Leg Press,,137.5,11,,,TOP_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Leg Press,,130.0,11,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Leg Press,,130.0,9,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Leg Press,,130.0,9,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Romanian Deadlift,,30.0,12,,,WARMUP_SET
+legs,2025-12-05 07:48:43,01:07:36,Romanian Deadlift,,60.0,9,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Romanian Deadlift,,60.0,9,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Romanian Deadlift,,60.0,8,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Leg Extension,,20.0,15,,,WARMUP_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Leg Extension,,37.5,10,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Leg Extension,,37.5,12,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Leg Extension,,37.5,11,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Leg Extension,,37.5,10,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Lying Leg Curl,,15.0,15,,,WARMUP_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Lying Leg Curl,,30.0,10,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Lying Leg Curl,,30.0,12,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Lying Leg Curl,,30.0,10,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Lying Leg Curl,,30.0,9,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Calf Raise,,25.0,14,,,WARMUP_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Calf Raise,,47.5,19,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Calf Raise,,47.5,12,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Calf Raise,,47.5,14,,,NORMAL_SET
+legs,2025-12-05 07:48:43,01:07:36,Lever Seated Calf Raise,,47.5,14,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Bench Press,,35.0,15,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Bench Press,,75.0,6,,,TOP_SET
+push,2025-12-06 19:08:59,01:08:28,Bench Press,,72.5,10,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Bench Press,,72.5,11,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Dumbbell Incline Bench Press,,10.0,13,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Dumbbell Incline Bench Press,,22.5,12,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Dumbbell Incline Bench Press,,22.5,11,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Dumbbell Incline Bench Press,,22.5,7,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Standing Fly,,5.0,12,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Standing Fly,,12.5,10,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Standing Fly,,12.5,11,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Standing Fly,,12.5,12,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lever Military Press,,20.0,14,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Lever Military Press,,42.5,8,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lever Military Press,,42.5,9,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lever Military Press,,42.5,8,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lever Military Press,,42.5,5,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Lateral Raise,,10.0,11,,,TOP_SET
+push,2025-12-06 19:08:59,01:08:28,Lateral Raise,,10.0,14,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lateral Raise,,10.0,14,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Triceps Pushdown,,12.5,12,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Triceps Pushdown,,25.0,13,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Triceps Pushdown,,25.0,14,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Cable Triceps Pushdown,,25.0,11,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lying Triceps Extension,,10.0,14,,,WARMUP_SET
+push,2025-12-06 19:08:59,01:08:28,Lying Triceps Extension,,20.0,10,,,TOP_SET
+push,2025-12-06 19:08:59,01:08:28,Lying Triceps Extension,,20.0,12,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lying Triceps Extension,,20.0,10,,,NORMAL_SET
+push,2025-12-06 19:08:59,01:08:28,Lying Triceps Extension,,20.0,7,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Bent Over Row,,30.0,15,,,WARMUP_SET
+pull,2025-12-08 18:34:30,01:12:21,Bent Over Row,,62.5,8,,,TOP_SET
+pull,2025-12-08 18:34:30,01:12:21,Bent Over Row,,60.0,7,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Bent Over Row,,60.0,9,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Wide-Grip Lat Pulldown,,25.0,15,,,WARMUP_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Wide-Grip Lat Pulldown,,50.0,10,,,TOP_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Wide-Grip Lat Pulldown,,47.5,11,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Wide-Grip Lat Pulldown,,47.5,10,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Lever Seated Row,,25.0,13,,,WARMUP_SET
+pull,2025-12-08 18:34:30,01:12:21,Lever Seated Row,,47.5,8,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Lever Seated Row,,47.5,12,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Lever Seated Row,,47.5,9,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Standing Face Pull (with Rope),,10.0,15,,,WARMUP_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Standing Face Pull (with Rope),,20.0,15,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Standing Face Pull (with Rope),,20.0,13,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Cable Standing Face Pull (with Rope),,20.0,14,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Barbell Curl,,12.5,13,,,WARMUP_SET
+pull,2025-12-08 18:34:30,01:12:21,Barbell Curl,,25.0,11,,,TOP_SET
+pull,2025-12-08 18:34:30,01:12:21,Barbell Curl,,25.0,10,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Barbell Curl,,25.0,9,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Hammer Curl,,5.0,15,,,WARMUP_SET
+pull,2025-12-08 18:34:30,01:12:21,Hammer Curl,,12.5,10,,,TOP_SET
+pull,2025-12-08 18:34:30,01:12:21,Hammer Curl,,12.5,12,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Hammer Curl,,12.5,11,,,NORMAL_SET
+pull,2025-12-08 18:34:30,01:12:21,Hammer Curl,,12.5,9,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Bench Press,,35.0,14,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Bench Press,,70.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Bench Press,,70.0,6,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Bench Press,,70.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Dumbbell Incline Bench Press,,12.5,12,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Dumbbell Incline Bench Press,,25.0,9,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Dumbbell Incline Bench Press,,25.0,8,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Dumbbell Incline Bench Press,,25.0,7,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Standing Fly,,5.0,12,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Standing Fly,,12.5,12,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Standing Fly,,12.5,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Standing Fly,,12.5,10,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lever Military Press,,20.0,13,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Lever Military Press,,42.5,7,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lever Military Press,,42.5,9,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lever Military Press,,42.5,9,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lateral Raise,,5.0,15,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Lateral Raise,,10.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lateral Raise,,10.0,15,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lateral Raise,,10.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lateral Raise,,10.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Triceps Pushdown,,12.5,12,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Triceps Pushdown,,25.0,12,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Triceps Pushdown,,25.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Cable Triceps Pushdown,,25.0,9,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lying Triceps Extension,,10.0,14,,,WARMUP_SET
+push,2025-12-08 18:55:34,00:52:39,Lying Triceps Extension,,20.0,10,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lying Triceps Extension,,20.0,11,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lying Triceps Extension,,20.0,9,,,NORMAL_SET
+push,2025-12-08 18:55:34,00:52:39,Lying Triceps Extension,,20.0,9,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Bent Over Row,,30.0,14,,,WARMUP_SET
+pull,2025-12-10 17:12:24,01:20:06,Bent Over Row,,65.0,8,,,TOP_SET
+pull,2025-12-10 17:12:24,01:20:06,Bent Over Row,,62.5,8,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Bent Over Row,,62.5,5,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Bent Over Row,,62.5,7,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Wide-Grip Lat Pulldown,,25.0,12,,,WARMUP_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Wide-Grip Lat Pulldown,,52.5,11,,,TOP_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Wide-Grip Lat Pulldown,,50.0,10,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Wide-Grip Lat Pulldown,,50.0,8,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Wide-Grip Lat Pulldown,,50.0,10,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Lever Seated Row,,25.0,13,,,WARMUP_SET
+pull,2025-12-10 17:12:24,01:20:06,Lever Seated Row,,50.0,9,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Lever Seated Row,,50.0,9,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Lever Seated Row,,50.0,7,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Lever Seated Row,,50.0,6,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Standing Face Pull (with Rope),,10.0,15,,,WARMUP_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Standing Face Pull (with Rope),,20.0,14,,,TOP_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Standing Face Pull (with Rope),,20.0,12,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Cable Standing Face Pull (with Rope),,20.0,13,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Barbell Curl,,12.5,15,,,WARMUP_SET
+pull,2025-12-10 17:12:24,01:20:06,Barbell Curl,,25.0,9,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Barbell Curl,,25.0,12,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Barbell Curl,,25.0,9,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Hammer Curl,,5.0,14,,,WARMUP_SET
+pull,2025-12-10 17:12:24,01:20:06,Hammer Curl,,12.5,11,,,TOP_SET
+pull,2025-12-10 17:12:24,01:20:06,Hammer Curl,,12.5,11,,,NORMAL_SET
+pull,2025-12-10 17:12:24,01:20:06,Hammer Curl,,12.5,10,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Full Squat,,40.0,13,,,WARMUP_SET
+legs,2025-12-12 17:51:07,01:19:04,Full Squat,,77.5,10,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Full Squat,,77.5,8,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Full Squat,,77.5,8,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Full Squat,,77.5,5,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Leg Press,,65.0,15,,,WARMUP_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Leg Press,,127.5,10,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Leg Press,,127.5,11,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Leg Press,,127.5,9,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Romanian Deadlift,,32.5,14,,,WARMUP_SET
+legs,2025-12-12 17:51:07,01:19:04,Romanian Deadlift,,67.5,9,,,TOP_SET
+legs,2025-12-12 17:51:07,01:19:04,Romanian Deadlift,,65.0,9,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Romanian Deadlift,,65.0,7,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Romanian Deadlift,,65.0,8,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Leg Extension,,20.0,12,,,WARMUP_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Leg Extension,,40.0,14,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Leg Extension,,40.0,14,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Leg Extension,,40.0,10,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Leg Extension,,40.0,13,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Lying Leg Curl,,15.0,15,,,WARMUP_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Lying Leg Curl,,32.5,11,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Lying Leg Curl,,32.5,10,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Lying Leg Curl,,32.5,9,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Lying Leg Curl,,32.5,8,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Calf Raise,,27.5,14,,,WARMUP_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Calf Raise,,55.0,13,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Calf Raise,,55.0,20,,,NORMAL_SET
+legs,2025-12-12 17:51:07,01:19:04,Lever Seated Calf Raise,,55.0,13,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Bench Press,,37.5,15,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Bench Press,,80.0,11,,,TOP_SET
+push,2025-12-13 18:29:23,01:32:47,Bench Press,,75.0,9,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Bench Press,,75.0,10,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Bench Press,,75.0,4,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Dumbbell Incline Bench Press,,12.5,15,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Dumbbell Incline Bench Press,,25.0,8,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Dumbbell Incline Bench Press,,25.0,9,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Dumbbell Incline Bench Press,,25.0,10,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Standing Fly,,5.0,13,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Standing Fly,,12.5,10,,,TOP_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Standing Fly,,12.5,12,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Standing Fly,,12.5,13,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lever Military Press,,22.5,14,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Lever Military Press,,45.0,9,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lever Military Press,,45.0,6,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lever Military Press,,45.0,8,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Lateral Raise,,10.0,15,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lateral Raise,,10.0,10,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lateral Raise,,10.0,9,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lateral Raise,,10.0,10,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Triceps Pushdown,,12.5,13,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Triceps Pushdown,,25.0,11,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Triceps Pushdown,,25.0,14,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Triceps Pushdown,,25.0,10,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Cable Triceps Pushdown,,25.0,12,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lying Triceps Extension,,10.0,13,,,WARMUP_SET
+push,2025-12-13 18:29:23,01:32:47,Lying Triceps Extension,,20.0,9,,,TOP_SET
+push,2025-12-13 18:29:23,01:32:47,Lying Triceps Extension,,20.0,12,,,NORMAL_SET
+push,2025-12-13 18:29:23,01:32:47,Lying Triceps Extension,,20.0,7,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Bent Over Row,,30.0,13,,,WARMUP_SET
+pull,2025-12-15 17:54:09,00:58:34,Bent Over Row,,62.5,6,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Bent Over Row,,62.5,8,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Bent Over Row,,62.5,6,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Wide-Grip Lat Pulldown,,25.0,12,,,WARMUP_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Wide-Grip Lat Pulldown,,50.0,10,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Wide-Grip Lat Pulldown,,50.0,11,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Wide-Grip Lat Pulldown,,50.0,11,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Lever Seated Row,,25.0,12,,,WARMUP_SET
+pull,2025-12-15 17:54:09,00:58:34,Lever Seated Row,,50.0,11,,,TOP_SET
+pull,2025-12-15 17:54:09,00:58:34,Lever Seated Row,,47.5,12,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Lever Seated Row,,47.5,11,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Standing Face Pull (with Rope),,10.0,13,,,WARMUP_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Standing Face Pull (with Rope),,20.0,12,,,TOP_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Standing Face Pull (with Rope),,20.0,14,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Standing Face Pull (with Rope),,20.0,14,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Cable Standing Face Pull (with Rope),,20.0,10,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Barbell Curl,,12.5,15,,,WARMUP_SET
+pull,2025-12-15 17:54:09,00:58:34,Barbell Curl,,25.0,11,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Barbell Curl,,25.0,11,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Barbell Curl,,25.0,10,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Hammer Curl,,5.0,12,,,WARMUP_SET
+pull,2025-12-15 17:54:09,00:58:34,Hammer Curl,,12.5,12,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Hammer Curl,,12.5,10,,,NORMAL_SET
+pull,2025-12-15 17:54:09,00:58:34,Hammer Curl,,12.5,10,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Bench Press,,40.0,14,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Bench Press,,80.0,10,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Bench Press,,80.0,6,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Bench Press,,80.0,11,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Dumbbell Incline Bench Press,,15.0,13,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Dumbbell Incline Bench Press,,30.0,11,,,TOP_SET
+push,2025-12-15 19:35:45,01:10:24,Dumbbell Incline Bench Press,,27.5,11,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Dumbbell Incline Bench Press,,27.5,9,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Standing Fly,,7.5,15,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Standing Fly,,15.0,15,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Standing Fly,,15.0,13,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Standing Fly,,15.0,11,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lever Military Press,,25.0,14,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Lever Military Press,,47.5,9,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lever Military Press,,47.5,6,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lever Military Press,,47.5,5,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lateral Raise,,5.0,14,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lateral Raise,,12.5,13,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Triceps Pushdown,,15.0,12,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Triceps Pushdown,,30.0,12,,,TOP_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Triceps Pushdown,,27.5,13,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Cable Triceps Pushdown,,27.5,14,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lying Triceps Extension,,10.0,14,,,WARMUP_SET
+push,2025-12-15 19:35:45,01:10:24,Lying Triceps Extension,,20.0,10,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lying Triceps Extension,,20.0,12,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lying Triceps Extension,,20.0,11,,,NORMAL_SET
+push,2025-12-15 19:35:45,01:10:24,Lying Triceps Extension,,20.0,7,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Bent Over Row,,32.5,14,,,WARMUP_SET
+pull,2025-12-17 08:42:30,01:04:54,Bent Over Row,,65.0,8,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Bent Over Row,,65.0,9,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Bent Over Row,,65.0,9,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Wide-Grip Lat Pulldown,,27.5,12,,,WARMUP_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Wide-Grip Lat Pulldown,,55.0,10,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Wide-Grip Lat Pulldown,,55.0,10,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Wide-Grip Lat Pulldown,,55.0,9,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Wide-Grip Lat Pulldown,,55.0,8,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Lever Seated Row,,25.0,13,,,WARMUP_SET
+pull,2025-12-17 08:42:30,01:04:54,Lever Seated Row,,50.0,12,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Lever Seated Row,,50.0,8,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Lever Seated Row,,50.0,8,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Standing Face Pull (with Rope),,10.0,12,,,WARMUP_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Standing Face Pull (with Rope),,22.5,13,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Standing Face Pull (with Rope),,22.5,15,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Cable Standing Face Pull (with Rope),,22.5,13,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Barbell Curl,,15.0,14,,,WARMUP_SET
+pull,2025-12-17 08:42:30,01:04:54,Barbell Curl,,30.0,10,,,TOP_SET
+pull,2025-12-17 08:42:30,01:04:54,Barbell Curl,,27.5,12,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Barbell Curl,,27.5,11,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Barbell Curl,,27.5,6,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Hammer Curl,,7.5,13,,,WARMUP_SET
+pull,2025-12-17 08:42:30,01:04:54,Hammer Curl,,15.0,12,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Hammer Curl,,15.0,10,,,NORMAL_SET
+pull,2025-12-17 08:42:30,01:04:54,Hammer Curl,,15.0,10,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Full Squat,,42.5,14,,,WARMUP_SET
+legs,2025-12-19 18:42:27,01:21:38,Full Squat,,85.0,9,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Full Squat,,85.0,8,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Full Squat,,85.0,4,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Leg Press,,70.0,15,,,WARMUP_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Leg Press,,137.5,10,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Leg Press,,137.5,11,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Leg Press,,137.5,11,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Leg Press,,137.5,6,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Romanian Deadlift,,30.0,14,,,WARMUP_SET
+legs,2025-12-19 18:42:27,01:21:38,Romanian Deadlift,,65.0,8,,,TOP_SET
+legs,2025-12-19 18:42:27,01:21:38,Romanian Deadlift,,62.5,9,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Romanian Deadlift,,62.5,8,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Leg Extension,,20.0,15,,,WARMUP_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Leg Extension,,40.0,13,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Leg Extension,,40.0,13,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Leg Extension,,40.0,13,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Leg Extension,,40.0,13,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Lying Leg Curl,,17.5,14,,,WARMUP_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Lying Leg Curl,,37.5,11,,,TOP_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Lying Leg Curl,,35.0,10,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Lying Leg Curl,,35.0,10,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Calf Raise,,27.5,12,,,WARMUP_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Calf Raise,,55.0,18,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Calf Raise,,55.0,18,,,NORMAL_SET
+legs,2025-12-19 18:42:27,01:21:38,Lever Seated Calf Raise,,55.0,15,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Bench Press,,40.0,15,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Bench Press,,80.0,8,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Bench Press,,80.0,12,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Bench Press,,80.0,5,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Bench Press,,80.0,5,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Dumbbell Incline Bench Press,,15.0,15,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Dumbbell Incline Bench Press,,27.5,8,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Dumbbell Incline Bench Press,,27.5,10,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Dumbbell Incline Bench Press,,27.5,9,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Dumbbell Incline Bench Press,,27.5,7,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Standing Fly,,7.5,13,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Standing Fly,,15.0,14,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Standing Fly,,15.0,14,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Standing Fly,,15.0,13,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lever Military Press,,22.5,14,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Lever Military Press,,45.0,7,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lever Military Press,,45.0,7,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lever Military Press,,45.0,7,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Lateral Raise,,10.0,10,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lateral Raise,,10.0,15,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lateral Raise,,10.0,12,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lateral Raise,,10.0,11,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Triceps Pushdown,,15.0,15,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Triceps Pushdown,,30.0,14,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Triceps Pushdown,,30.0,14,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Triceps Pushdown,,30.0,11,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Cable Triceps Pushdown,,30.0,13,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lying Triceps Extension,,10.0,15,,,WARMUP_SET
+push,2025-12-20 07:25:01,01:10:10,Lying Triceps Extension,,20.0,11,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lying Triceps Extension,,20.0,10,,,NORMAL_SET
+push,2025-12-20 07:25:01,01:10:10,Lying Triceps Extension,,20.0,9,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Bent Over Row,,32.5,15,,,WARMUP_SET
+pull,2025-12-22 19:03:22,01:22:04,Bent Over Row,,65.0,6,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Bent Over Row,,65.0,8,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Bent Over Row,,65.0,5,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Wide-Grip Lat Pulldown,,25.0,12,,,WARMUP_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Wide-Grip Lat Pulldown,,52.5,12,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Wide-Grip Lat Pulldown,,52.5,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Wide-Grip Lat Pulldown,,52.5,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Wide-Grip Lat Pulldown,,52.5,10,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Lever Seated Row,,25.0,12,,,WARMUP_SET
+pull,2025-12-22 19:03:22,01:22:04,Lever Seated Row,,52.5,12,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Lever Seated Row,,52.5,10,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Lever Seated Row,,52.5,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Standing Face Pull (with Rope),,10.0,13,,,WARMUP_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Standing Face Pull (with Rope),,20.0,15,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Standing Face Pull (with Rope),,20.0,14,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Cable Standing Face Pull (with Rope),,20.0,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Barbell Curl,,15.0,13,,,WARMUP_SET
+pull,2025-12-22 19:03:22,01:22:04,Barbell Curl,,30.0,9,,,TOP_SET
+pull,2025-12-22 19:03:22,01:22:04,Barbell Curl,,27.5,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Barbell Curl,,27.5,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Hammer Curl,,7.5,13,,,WARMUP_SET
+pull,2025-12-22 19:03:22,01:22:04,Hammer Curl,,15.0,11,,,TOP_SET
+pull,2025-12-22 19:03:22,01:22:04,Hammer Curl,,15.0,11,,,NORMAL_SET
+pull,2025-12-22 19:03:22,01:22:04,Hammer Curl,,15.0,10,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Bench Press,,40.0,14,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Bench Press,,77.5,10,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Bench Press,,77.5,8,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Bench Press,,77.5,7,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Dumbbell Incline Bench Press,,15.0,13,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Dumbbell Incline Bench Press,,27.5,8,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Dumbbell Incline Bench Press,,27.5,9,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Dumbbell Incline Bench Press,,27.5,9,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Standing Fly,,7.5,15,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Standing Fly,,15.0,14,,,TOP_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Standing Fly,,15.0,10,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Standing Fly,,15.0,11,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lever Military Press,,25.0,14,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Lever Military Press,,50.0,10,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lever Military Press,,50.0,9,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lever Military Press,,50.0,9,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lateral Raise,,5.0,14,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Lateral Raise,,12.5,11,,,TOP_SET
+push,2025-12-22 19:03:50,01:30:41,Lateral Raise,,12.5,12,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lateral Raise,,12.5,12,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Triceps Pushdown,,15.0,13,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Triceps Pushdown,,30.0,10,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Triceps Pushdown,,30.0,10,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Cable Triceps Pushdown,,30.0,13,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lying Triceps Extension,,10.0,12,,,WARMUP_SET
+push,2025-12-22 19:03:50,01:30:41,Lying Triceps Extension,,22.5,10,,,TOP_SET
+push,2025-12-22 19:03:50,01:30:41,Lying Triceps Extension,,22.5,12,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lying Triceps Extension,,22.5,8,,,NORMAL_SET
+push,2025-12-22 19:03:50,01:30:41,Lying Triceps Extension,,22.5,10,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Bent Over Row,,35.0,13,,,WARMUP_SET
+pull,2025-12-24 18:09:10,01:01:53,Bent Over Row,,72.5,9,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Bent Over Row,,72.5,8,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Bent Over Row,,72.5,6,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Bent Over Row,,72.5,7,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Wide-Grip Lat Pulldown,,27.5,15,,,WARMUP_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Wide-Grip Lat Pulldown,,55.0,12,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Wide-Grip Lat Pulldown,,55.0,11,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Wide-Grip Lat Pulldown,,55.0,8,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Lever Seated Row,,25.0,15,,,WARMUP_SET
+pull,2025-12-24 18:09:10,01:01:53,Lever Seated Row,,55.0,10,,,TOP_SET
+pull,2025-12-24 18:09:10,01:01:53,Lever Seated Row,,52.5,12,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Lever Seated Row,,52.5,11,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Standing Face Pull (with Rope),,10.0,13,,,WARMUP_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Standing Face Pull (with Rope),,22.5,13,,,TOP_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Standing Face Pull (with Rope),,22.5,12,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Cable Standing Face Pull (with Rope),,22.5,14,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Barbell Curl,,15.0,12,,,WARMUP_SET
+pull,2025-12-24 18:09:10,01:01:53,Barbell Curl,,32.5,12,,,TOP_SET
+pull,2025-12-24 18:09:10,01:01:53,Barbell Curl,,30.0,10,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Barbell Curl,,30.0,7,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Barbell Curl,,30.0,7,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Hammer Curl,,7.5,13,,,WARMUP_SET
+pull,2025-12-24 18:09:10,01:01:53,Hammer Curl,,15.0,10,,,TOP_SET
+pull,2025-12-24 18:09:10,01:01:53,Hammer Curl,,15.0,10,,,NORMAL_SET
+pull,2025-12-24 18:09:10,01:01:53,Hammer Curl,,15.0,10,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Full Squat,,45.0,14,,,WARMUP_SET
+legs,2025-12-26 17:59:01,01:16:03,Full Squat,,95.0,8,,,TOP_SET
+legs,2025-12-26 17:59:01,01:16:03,Full Squat,,90.0,7,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Full Squat,,90.0,5,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Leg Press,,70.0,12,,,WARMUP_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Leg Press,,150.0,10,,,TOP_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Leg Press,,142.5,9,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Leg Press,,142.5,7,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Leg Press,,142.5,8,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Romanian Deadlift,,35.0,15,,,WARMUP_SET
+legs,2025-12-26 17:59:01,01:16:03,Romanian Deadlift,,75.0,8,,,TOP_SET
+legs,2025-12-26 17:59:01,01:16:03,Romanian Deadlift,,72.5,9,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Romanian Deadlift,,72.5,8,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Romanian Deadlift,,72.5,8,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Leg Extension,,20.0,12,,,WARMUP_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Leg Extension,,42.5,12,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Leg Extension,,42.5,11,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Leg Extension,,42.5,13,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Lying Leg Curl,,20.0,15,,,WARMUP_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Lying Leg Curl,,40.0,11,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Lying Leg Curl,,40.0,10,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Lying Leg Curl,,40.0,9,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Calf Raise,,30.0,15,,,WARMUP_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Calf Raise,,60.0,13,,,TOP_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Calf Raise,,57.5,19,,,NORMAL_SET
+legs,2025-12-26 17:59:01,01:16:03,Lever Seated Calf Raise,,57.5,19,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Bench Press,,40.0,14,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Bench Press,,82.5,6,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Bench Press,,82.5,7,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Bench Press,,82.5,9,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Dumbbell Incline Bench Press,,15.0,12,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Dumbbell Incline Bench Press,,27.5,10,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Dumbbell Incline Bench Press,,27.5,12,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Dumbbell Incline Bench Press,,27.5,11,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Dumbbell Incline Bench Press,,27.5,10,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Standing Fly,,7.5,12,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Standing Fly,,15.0,13,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Standing Fly,,15.0,13,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Standing Fly,,15.0,11,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lever Military Press,,25.0,12,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Lever Military Press,,50.0,6,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lever Military Press,,50.0,6,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lever Military Press,,50.0,9,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lateral Raise,,5.0,14,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Lateral Raise,,12.5,10,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lateral Raise,,12.5,12,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Triceps Pushdown,,15.0,15,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Triceps Pushdown,,30.0,13,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Triceps Pushdown,,30.0,11,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Triceps Pushdown,,30.0,9,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Cable Triceps Pushdown,,30.0,13,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lying Triceps Extension,,10.0,15,,,WARMUP_SET
+push,2025-12-27 07:40:32,01:26:15,Lying Triceps Extension,,22.5,10,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lying Triceps Extension,,22.5,9,,,NORMAL_SET
+push,2025-12-27 07:40:32,01:26:15,Lying Triceps Extension,,22.5,7,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Bent Over Row,,35.0,15,,,WARMUP_SET
+pull,2025-12-29 17:59:19,01:22:25,Bent Over Row,,75.0,6,,,TOP_SET
+pull,2025-12-29 17:59:19,01:22:25,Bent Over Row,,72.5,7,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Bent Over Row,,72.5,7,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Wide-Grip Lat Pulldown,,27.5,12,,,WARMUP_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Wide-Grip Lat Pulldown,,55.0,10,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Wide-Grip Lat Pulldown,,55.0,10,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Wide-Grip Lat Pulldown,,55.0,10,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Wide-Grip Lat Pulldown,,55.0,9,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Lever Seated Row,,27.5,15,,,WARMUP_SET
+pull,2025-12-29 17:59:19,01:22:25,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Lever Seated Row,,55.0,11,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Standing Face Pull (with Rope),,10.0,14,,,WARMUP_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Standing Face Pull (with Rope),,22.5,15,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Standing Face Pull (with Rope),,22.5,13,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Cable Standing Face Pull (with Rope),,22.5,13,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Barbell Curl,,15.0,12,,,WARMUP_SET
+pull,2025-12-29 17:59:19,01:22:25,Barbell Curl,,30.0,10,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Barbell Curl,,30.0,12,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Barbell Curl,,30.0,10,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Hammer Curl,,7.5,15,,,WARMUP_SET
+pull,2025-12-29 17:59:19,01:22:25,Hammer Curl,,15.0,11,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Hammer Curl,,15.0,11,,,NORMAL_SET
+pull,2025-12-29 17:59:19,01:22:25,Hammer Curl,,15.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Bench Press,,42.5,15,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Bench Press,,90.0,10,,,TOP_SET
+push,2025-12-29 17:40:50,00:53:04,Bench Press,,85.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Bench Press,,85.0,6,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Dumbbell Incline Bench Press,,15.0,13,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Dumbbell Incline Bench Press,,30.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Dumbbell Incline Bench Press,,30.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Dumbbell Incline Bench Press,,30.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Dumbbell Incline Bench Press,,30.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Standing Fly,,7.5,12,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Standing Fly,,15.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Standing Fly,,15.0,12,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Standing Fly,,15.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Standing Fly,,15.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lever Military Press,,27.5,13,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Lever Military Press,,55.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lever Military Press,,55.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lever Military Press,,55.0,6,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lever Military Press,,55.0,4,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lateral Raise,,12.5,9,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Triceps Pushdown,,15.0,14,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Triceps Pushdown,,30.0,13,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Triceps Pushdown,,30.0,14,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Triceps Pushdown,,30.0,11,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Cable Triceps Pushdown,,30.0,13,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lying Triceps Extension,,12.5,15,,,WARMUP_SET
+push,2025-12-29 17:40:50,00:53:04,Lying Triceps Extension,,25.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lying Triceps Extension,,25.0,8,,,NORMAL_SET
+push,2025-12-29 17:40:50,00:53:04,Lying Triceps Extension,,25.0,10,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Bent Over Row,,37.5,14,,,WARMUP_SET
+pull,2025-12-31 08:57:45,01:18:05,Bent Over Row,,80.0,8,,,TOP_SET
+pull,2025-12-31 08:57:45,01:18:05,Bent Over Row,,75.0,10,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Bent Over Row,,75.0,9,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Bent Over Row,,75.0,6,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Wide-Grip Lat Pulldown,,30.0,13,,,WARMUP_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Wide-Grip Lat Pulldown,,62.5,9,,,TOP_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Wide-Grip Lat Pulldown,,60.0,12,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Wide-Grip Lat Pulldown,,60.0,8,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Wide-Grip Lat Pulldown,,60.0,6,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Lever Seated Row,,30.0,13,,,WARMUP_SET
+pull,2025-12-31 08:57:45,01:18:05,Lever Seated Row,,57.5,11,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Lever Seated Row,,57.5,12,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Lever Seated Row,,57.5,11,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Standing Face Pull (with Rope),,10.0,13,,,WARMUP_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Standing Face Pull (with Rope),,22.5,12,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Standing Face Pull (with Rope),,22.5,15,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Standing Face Pull (with Rope),,22.5,14,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Cable Standing Face Pull (with Rope),,22.5,13,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Barbell Curl,,15.0,12,,,WARMUP_SET
+pull,2025-12-31 08:57:45,01:18:05,Barbell Curl,,32.5,10,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Barbell Curl,,32.5,11,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Barbell Curl,,32.5,10,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Hammer Curl,,7.5,14,,,WARMUP_SET
+pull,2025-12-31 08:57:45,01:18:05,Hammer Curl,,15.0,12,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Hammer Curl,,15.0,10,,,NORMAL_SET
+pull,2025-12-31 08:57:45,01:18:05,Hammer Curl,,15.0,9,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Full Squat,,45.0,13,,,WARMUP_SET
+legs,2026-01-02 18:32:58,00:53:53,Full Squat,,92.5,6,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Full Squat,,92.5,10,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Full Squat,,92.5,5,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Leg Press,,77.5,14,,,WARMUP_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Leg Press,,155.0,10,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Leg Press,,155.0,12,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Leg Press,,155.0,9,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Romanian Deadlift,,35.0,14,,,WARMUP_SET
+legs,2026-01-02 18:32:58,00:53:53,Romanian Deadlift,,70.0,10,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Romanian Deadlift,,70.0,10,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Romanian Deadlift,,70.0,7,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Romanian Deadlift,,70.0,8,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Leg Extension,,25.0,13,,,WARMUP_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Leg Extension,,50.0,15,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Leg Extension,,50.0,14,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Leg Extension,,50.0,11,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Lying Leg Curl,,20.0,12,,,WARMUP_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Lying Leg Curl,,40.0,10,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Lying Leg Curl,,40.0,12,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Lying Leg Curl,,40.0,11,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Calf Raise,,30.0,13,,,WARMUP_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Calf Raise,,62.5,18,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Calf Raise,,62.5,12,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Calf Raise,,62.5,18,,,NORMAL_SET
+legs,2026-01-02 18:32:58,00:53:53,Lever Seated Calf Raise,,62.5,18,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Bench Press,,42.5,15,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Bench Press,,85.0,9,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Bench Press,,85.0,6,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Bench Press,,85.0,6,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Dumbbell Incline Bench Press,,15.0,15,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Dumbbell Incline Bench Press,,30.0,9,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Dumbbell Incline Bench Press,,30.0,9,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Dumbbell Incline Bench Press,,30.0,9,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Standing Fly,,10.0,14,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Standing Fly,,17.5,12,,,TOP_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Standing Fly,,17.5,11,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Standing Fly,,17.5,11,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Standing Fly,,17.5,12,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lever Military Press,,25.0,14,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Lever Military Press,,52.5,9,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lever Military Press,,52.5,9,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lever Military Press,,52.5,6,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lateral Raise,,5.0,12,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Lateral Raise,,12.5,13,,,TOP_SET
+push,2026-01-03 17:41:19,01:20:15,Lateral Raise,,12.5,13,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lateral Raise,,12.5,10,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Triceps Pushdown,,15.0,13,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Triceps Pushdown,,35.0,14,,,TOP_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Triceps Pushdown,,32.5,11,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Cable Triceps Pushdown,,32.5,10,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lying Triceps Extension,,10.0,15,,,WARMUP_SET
+push,2026-01-03 17:41:19,01:20:15,Lying Triceps Extension,,22.5,10,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lying Triceps Extension,,22.5,8,,,NORMAL_SET
+push,2026-01-03 17:41:19,01:20:15,Lying Triceps Extension,,22.5,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Bent Over Row,,35.0,12,,,WARMUP_SET
+pull,2026-01-05 19:29:15,01:03:37,Bent Over Row,,72.5,9,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Bent Over Row,,72.5,9,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Bent Over Row,,72.5,7,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Wide-Grip Lat Pulldown,,30.0,12,,,WARMUP_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Wide-Grip Lat Pulldown,,60.0,9,,,TOP_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Wide-Grip Lat Pulldown,,57.5,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Wide-Grip Lat Pulldown,,57.5,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Lever Seated Row,,27.5,15,,,WARMUP_SET
+pull,2026-01-05 19:29:15,01:03:37,Lever Seated Row,,55.0,12,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Lever Seated Row,,55.0,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Lever Seated Row,,55.0,11,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Standing Face Pull (with Rope),,10.0,15,,,WARMUP_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Standing Face Pull (with Rope),,22.5,15,,,TOP_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Standing Face Pull (with Rope),,22.5,14,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Standing Face Pull (with Rope),,22.5,11,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Cable Standing Face Pull (with Rope),,22.5,11,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Barbell Curl,,15.0,15,,,WARMUP_SET
+pull,2026-01-05 19:29:15,01:03:37,Barbell Curl,,32.5,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Barbell Curl,,32.5,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Barbell Curl,,32.5,8,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Hammer Curl,,7.5,15,,,WARMUP_SET
+pull,2026-01-05 19:29:15,01:03:37,Hammer Curl,,15.0,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Hammer Curl,,15.0,10,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Hammer Curl,,15.0,11,,,NORMAL_SET
+pull,2026-01-05 19:29:15,01:03:37,Hammer Curl,,15.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Bench Press,,45.0,14,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Bench Press,,87.5,8,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Bench Press,,87.5,10,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Bench Press,,87.5,10,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Bench Press,,87.5,10,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Dumbbell Incline Bench Press,,15.0,14,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Dumbbell Incline Bench Press,,30.0,12,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Dumbbell Incline Bench Press,,30.0,12,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Dumbbell Incline Bench Press,,30.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Dumbbell Incline Bench Press,,30.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Standing Fly,,10.0,14,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Standing Fly,,17.5,15,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Standing Fly,,17.5,13,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Standing Fly,,17.5,13,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lever Military Press,,27.5,12,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Lever Military Press,,55.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lever Military Press,,55.0,10,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lever Military Press,,55.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lever Military Press,,55.0,5,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lateral Raise,,5.0,15,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lateral Raise,,12.5,14,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lateral Raise,,12.5,12,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Triceps Pushdown,,15.0,13,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Triceps Pushdown,,35.0,14,,,TOP_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Triceps Pushdown,,32.5,10,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Cable Triceps Pushdown,,32.5,10,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lying Triceps Extension,,12.5,14,,,WARMUP_SET
+push,2026-01-05 19:29:09,01:28:57,Lying Triceps Extension,,25.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lying Triceps Extension,,25.0,9,,,NORMAL_SET
+push,2026-01-05 19:29:09,01:28:57,Lying Triceps Extension,,25.0,10,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Bent Over Row,,40.0,12,,,WARMUP_SET
+pull,2026-01-07 19:49:39,01:20:55,Bent Over Row,,80.0,7,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Bent Over Row,,80.0,10,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Bent Over Row,,80.0,7,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Bent Over Row,,80.0,7,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Wide-Grip Lat Pulldown,,30.0,14,,,WARMUP_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Wide-Grip Lat Pulldown,,62.5,11,,,TOP_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Wide-Grip Lat Pulldown,,60.0,10,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Wide-Grip Lat Pulldown,,60.0,11,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Lever Seated Row,,27.5,14,,,WARMUP_SET
+pull,2026-01-07 19:49:39,01:20:55,Lever Seated Row,,55.0,11,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Lever Seated Row,,55.0,10,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Standing Face Pull (with Rope),,12.5,14,,,WARMUP_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Standing Face Pull (with Rope),,25.0,13,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Standing Face Pull (with Rope),,25.0,15,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Cable Standing Face Pull (with Rope),,25.0,13,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Barbell Curl,,15.0,14,,,WARMUP_SET
+pull,2026-01-07 19:49:39,01:20:55,Barbell Curl,,32.5,8,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Barbell Curl,,32.5,12,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Barbell Curl,,32.5,10,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Hammer Curl,,10.0,15,,,WARMUP_SET
+pull,2026-01-07 19:49:39,01:20:55,Hammer Curl,,17.5,10,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Hammer Curl,,17.5,11,,,NORMAL_SET
+pull,2026-01-07 19:49:39,01:20:55,Hammer Curl,,17.5,11,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Full Squat,,50.0,15,,,WARMUP_SET
+legs,2026-01-09 07:22:59,01:18:41,Full Squat,,102.5,6,,,TOP_SET
+legs,2026-01-09 07:22:59,01:18:41,Full Squat,,97.5,7,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Full Squat,,97.5,8,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Leg Press,,85.0,13,,,WARMUP_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Leg Press,,177.5,12,,,TOP_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Leg Press,,170.0,9,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Leg Press,,170.0,8,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Romanian Deadlift,,35.0,13,,,WARMUP_SET
+legs,2026-01-09 07:22:59,01:18:41,Romanian Deadlift,,72.5,8,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Romanian Deadlift,,72.5,9,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Romanian Deadlift,,72.5,8,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Romanian Deadlift,,72.5,8,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Leg Extension,,25.0,13,,,WARMUP_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Leg Extension,,52.5,14,,,TOP_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Leg Extension,,50.0,11,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Leg Extension,,50.0,12,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Lying Leg Curl,,20.0,15,,,WARMUP_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Lying Leg Curl,,42.5,12,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Lying Leg Curl,,42.5,11,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Lying Leg Curl,,42.5,10,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Calf Raise,,32.5,12,,,WARMUP_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Calf Raise,,65.0,15,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Calf Raise,,65.0,12,,,NORMAL_SET
+legs,2026-01-09 07:22:59,01:18:41,Lever Seated Calf Raise,,65.0,13,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Bench Press,,45.0,15,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Bench Press,,95.0,7,,,TOP_SET
+push,2026-01-10 18:56:53,01:01:59,Bench Press,,90.0,12,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Bench Press,,90.0,7,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Dumbbell Incline Bench Press,,15.0,12,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Dumbbell Incline Bench Press,,32.5,12,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Dumbbell Incline Bench Press,,32.5,10,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Dumbbell Incline Bench Press,,32.5,9,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Standing Fly,,10.0,15,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Standing Fly,,17.5,14,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Standing Fly,,17.5,11,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Standing Fly,,17.5,9,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lever Military Press,,27.5,15,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Lever Military Press,,57.5,8,,,TOP_SET
+push,2026-01-10 18:56:53,01:01:59,Lever Military Press,,55.0,6,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lever Military Press,,55.0,7,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lever Military Press,,55.0,6,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lateral Raise,,5.0,13,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Lateral Raise,,12.5,14,,,TOP_SET
+push,2026-01-10 18:56:53,01:01:59,Lateral Raise,,12.5,13,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lateral Raise,,12.5,12,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Triceps Pushdown,,15.0,12,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Triceps Pushdown,,32.5,15,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Triceps Pushdown,,32.5,11,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Cable Triceps Pushdown,,32.5,12,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lying Triceps Extension,,12.5,13,,,WARMUP_SET
+push,2026-01-10 18:56:53,01:01:59,Lying Triceps Extension,,25.0,10,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lying Triceps Extension,,25.0,11,,,NORMAL_SET
+push,2026-01-10 18:56:53,01:01:59,Lying Triceps Extension,,25.0,9,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Bent Over Row,,35.0,14,,,WARMUP_SET
+pull,2026-01-12 17:19:37,01:36:36,Bent Over Row,,72.5,7,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Bent Over Row,,72.5,6,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Bent Over Row,,72.5,8,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Bent Over Row,,72.5,6,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Wide-Grip Lat Pulldown,,30.0,14,,,WARMUP_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Wide-Grip Lat Pulldown,,57.5,8,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Wide-Grip Lat Pulldown,,57.5,10,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Wide-Grip Lat Pulldown,,57.5,9,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Wide-Grip Lat Pulldown,,57.5,10,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Lever Seated Row,,27.5,13,,,WARMUP_SET
+pull,2026-01-12 17:19:37,01:36:36,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Lever Seated Row,,55.0,12,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Standing Face Pull (with Rope),,12.5,15,,,WARMUP_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Standing Face Pull (with Rope),,25.0,13,,,TOP_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Standing Face Pull (with Rope),,25.0,12,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Standing Face Pull (with Rope),,25.0,14,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Cable Standing Face Pull (with Rope),,25.0,12,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Barbell Curl,,15.0,12,,,WARMUP_SET
+pull,2026-01-12 17:19:37,01:36:36,Barbell Curl,,35.0,12,,,TOP_SET
+pull,2026-01-12 17:19:37,01:36:36,Barbell Curl,,32.5,9,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Barbell Curl,,32.5,11,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Hammer Curl,,10.0,13,,,WARMUP_SET
+pull,2026-01-12 17:19:37,01:36:36,Hammer Curl,,17.5,12,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Hammer Curl,,17.5,12,,,NORMAL_SET
+pull,2026-01-12 17:19:37,01:36:36,Hammer Curl,,17.5,9,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Bench Press,,45.0,15,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Bench Press,,92.5,10,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Bench Press,,92.5,10,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Bench Press,,92.5,5,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Dumbbell Incline Bench Press,,15.0,14,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Dumbbell Incline Bench Press,,32.5,8,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Dumbbell Incline Bench Press,,32.5,8,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Dumbbell Incline Bench Press,,32.5,8,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Dumbbell Incline Bench Press,,32.5,10,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Standing Fly,,10.0,15,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Standing Fly,,17.5,15,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Standing Fly,,17.5,10,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Standing Fly,,17.5,9,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lever Military Press,,30.0,15,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Lever Military Press,,62.5,8,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lever Military Press,,62.5,7,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lever Military Press,,62.5,8,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lateral Raise,,7.5,15,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Lateral Raise,,15.0,13,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lateral Raise,,15.0,15,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lateral Raise,,15.0,14,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Triceps Pushdown,,20.0,13,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Triceps Pushdown,,37.5,12,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Triceps Pushdown,,37.5,14,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Triceps Pushdown,,37.5,12,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Cable Triceps Pushdown,,37.5,12,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lying Triceps Extension,,12.5,13,,,WARMUP_SET
+push,2026-01-12 18:05:57,01:22:28,Lying Triceps Extension,,25.0,8,,,TOP_SET
+push,2026-01-12 18:05:57,01:22:28,Lying Triceps Extension,,25.0,11,,,NORMAL_SET
+push,2026-01-12 18:05:57,01:22:28,Lying Triceps Extension,,25.0,11,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Bent Over Row,,40.0,13,,,WARMUP_SET
+pull,2026-01-14 18:34:24,01:04:15,Bent Over Row,,85.0,7,,,TOP_SET
+pull,2026-01-14 18:34:24,01:04:15,Bent Over Row,,80.0,6,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Bent Over Row,,80.0,5,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Wide-Grip Lat Pulldown,,32.5,15,,,WARMUP_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Wide-Grip Lat Pulldown,,65.0,8,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Wide-Grip Lat Pulldown,,65.0,8,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Wide-Grip Lat Pulldown,,65.0,7,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Wide-Grip Lat Pulldown,,65.0,10,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Lever Seated Row,,27.5,12,,,WARMUP_SET
+pull,2026-01-14 18:34:24,01:04:15,Lever Seated Row,,55.0,8,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Lever Seated Row,,55.0,11,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Standing Face Pull (with Rope),,12.5,12,,,WARMUP_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Standing Face Pull (with Rope),,25.0,14,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Standing Face Pull (with Rope),,25.0,14,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Cable Standing Face Pull (with Rope),,25.0,13,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Barbell Curl,,17.5,13,,,WARMUP_SET
+pull,2026-01-14 18:34:24,01:04:15,Barbell Curl,,35.0,12,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Barbell Curl,,35.0,10,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Barbell Curl,,35.0,9,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Barbell Curl,,35.0,6,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Hammer Curl,,10.0,13,,,WARMUP_SET
+pull,2026-01-14 18:34:24,01:04:15,Hammer Curl,,17.5,12,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Hammer Curl,,17.5,11,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Hammer Curl,,17.5,9,,,NORMAL_SET
+pull,2026-01-14 18:34:24,01:04:15,Hammer Curl,,17.5,9,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Full Squat,,52.5,13,,,WARMUP_SET
+legs,2026-01-16 18:50:33,01:10:44,Full Squat,,105.0,8,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Full Squat,,105.0,9,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Full Squat,,105.0,7,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Leg Press,,85.0,13,,,WARMUP_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Leg Press,,177.5,9,,,TOP_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Leg Press,,170.0,8,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Leg Press,,170.0,11,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Romanian Deadlift,,40.0,15,,,WARMUP_SET
+legs,2026-01-16 18:50:33,01:10:44,Romanian Deadlift,,80.0,10,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Romanian Deadlift,,80.0,8,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Romanian Deadlift,,80.0,8,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Romanian Deadlift,,80.0,6,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Leg Extension,,25.0,12,,,WARMUP_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Leg Extension,,52.5,12,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Leg Extension,,52.5,15,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Leg Extension,,52.5,10,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Lying Leg Curl,,20.0,15,,,WARMUP_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Lying Leg Curl,,42.5,12,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Lying Leg Curl,,42.5,10,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Lying Leg Curl,,42.5,9,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Lying Leg Curl,,42.5,10,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Calf Raise,,35.0,13,,,WARMUP_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Calf Raise,,75.0,15,,,TOP_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Calf Raise,,72.5,17,,,NORMAL_SET
+legs,2026-01-16 18:50:33,01:10:44,Lever Seated Calf Raise,,72.5,15,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Bench Press,,45.0,15,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Bench Press,,87.5,11,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Bench Press,,87.5,7,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Bench Press,,87.5,8,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Dumbbell Incline Bench Press,,15.0,14,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Dumbbell Incline Bench Press,,32.5,11,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Dumbbell Incline Bench Press,,32.5,10,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Dumbbell Incline Bench Press,,32.5,9,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Standing Fly,,10.0,15,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Standing Fly,,17.5,10,,,TOP_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Standing Fly,,17.5,15,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Standing Fly,,17.5,12,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lever Military Press,,30.0,14,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Lever Military Press,,62.5,8,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lever Military Press,,62.5,6,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lever Military Press,,62.5,9,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lateral Raise,,7.5,13,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Lateral Raise,,15.0,12,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lateral Raise,,15.0,14,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lateral Raise,,15.0,13,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Triceps Pushdown,,17.5,14,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Triceps Pushdown,,35.0,11,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Triceps Pushdown,,35.0,13,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Cable Triceps Pushdown,,35.0,13,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lying Triceps Extension,,15.0,15,,,WARMUP_SET
+push,2026-01-17 07:13:59,01:02:47,Lying Triceps Extension,,27.5,10,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lying Triceps Extension,,27.5,11,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lying Triceps Extension,,27.5,10,,,NORMAL_SET
+push,2026-01-17 07:13:59,01:02:47,Lying Triceps Extension,,27.5,9,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Bent Over Row,,40.0,15,,,WARMUP_SET
+pull,2026-01-19 08:46:50,01:12:10,Bent Over Row,,82.5,10,,,TOP_SET
+pull,2026-01-19 08:46:50,01:12:10,Bent Over Row,,77.5,6,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Bent Over Row,,77.5,9,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Wide-Grip Lat Pulldown,,30.0,12,,,WARMUP_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Wide-Grip Lat Pulldown,,62.5,8,,,TOP_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Wide-Grip Lat Pulldown,,60.0,11,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Wide-Grip Lat Pulldown,,60.0,8,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Wide-Grip Lat Pulldown,,60.0,7,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Lever Seated Row,,27.5,13,,,WARMUP_SET
+pull,2026-01-19 08:46:50,01:12:10,Lever Seated Row,,55.0,9,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Lever Seated Row,,55.0,10,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Lever Seated Row,,55.0,7,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Standing Face Pull (with Rope),,15.0,15,,,WARMUP_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Standing Face Pull (with Rope),,27.5,15,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Standing Face Pull (with Rope),,27.5,15,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Standing Face Pull (with Rope),,27.5,11,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Cable Standing Face Pull (with Rope),,27.5,10,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Barbell Curl,,17.5,14,,,WARMUP_SET
+pull,2026-01-19 08:46:50,01:12:10,Barbell Curl,,35.0,10,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Barbell Curl,,35.0,11,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Barbell Curl,,35.0,8,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Barbell Curl,,35.0,6,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Hammer Curl,,10.0,13,,,WARMUP_SET
+pull,2026-01-19 08:46:50,01:12:10,Hammer Curl,,17.5,10,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Hammer Curl,,17.5,11,,,NORMAL_SET
+pull,2026-01-19 08:46:50,01:12:10,Hammer Curl,,17.5,10,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Bench Press,,47.5,13,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Bench Press,,100.0,11,,,TOP_SET
+push,2026-01-19 18:05:23,01:15:29,Bench Press,,95.0,6,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Bench Press,,95.0,10,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Dumbbell Incline Bench Press,,17.5,12,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Dumbbell Incline Bench Press,,35.0,11,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Dumbbell Incline Bench Press,,35.0,12,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Dumbbell Incline Bench Press,,35.0,10,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Standing Fly,,10.0,12,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Standing Fly,,17.5,11,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Standing Fly,,17.5,13,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Standing Fly,,17.5,14,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Standing Fly,,17.5,10,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lever Military Press,,32.5,12,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Lever Military Press,,65.0,6,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lever Military Press,,65.0,10,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lever Military Press,,65.0,8,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lever Military Press,,65.0,6,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lateral Raise,,7.5,12,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Lateral Raise,,15.0,12,,,TOP_SET
+push,2026-01-19 18:05:23,01:15:29,Lateral Raise,,15.0,14,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lateral Raise,,15.0,14,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lateral Raise,,15.0,8,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Triceps Pushdown,,17.5,14,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Triceps Pushdown,,35.0,11,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Triceps Pushdown,,35.0,15,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Cable Triceps Pushdown,,35.0,12,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lying Triceps Extension,,15.0,14,,,WARMUP_SET
+push,2026-01-19 18:05:23,01:15:29,Lying Triceps Extension,,27.5,12,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lying Triceps Extension,,27.5,11,,,NORMAL_SET
+push,2026-01-19 18:05:23,01:15:29,Lying Triceps Extension,,27.5,11,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Bent Over Row,,42.5,12,,,WARMUP_SET
+pull,2026-01-21 17:24:48,01:37:08,Bent Over Row,,85.0,8,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Bent Over Row,,85.0,9,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Bent Over Row,,85.0,6,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Bent Over Row,,85.0,4,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Wide-Grip Lat Pulldown,,32.5,15,,,WARMUP_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Wide-Grip Lat Pulldown,,65.0,8,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Wide-Grip Lat Pulldown,,65.0,11,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Wide-Grip Lat Pulldown,,65.0,10,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Lever Seated Row,,30.0,15,,,WARMUP_SET
+pull,2026-01-21 17:24:48,01:37:08,Lever Seated Row,,60.0,9,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Lever Seated Row,,60.0,11,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Lever Seated Row,,60.0,7,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Standing Face Pull (with Rope),,15.0,14,,,WARMUP_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Standing Face Pull (with Rope),,27.5,12,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Standing Face Pull (with Rope),,27.5,13,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Cable Standing Face Pull (with Rope),,27.5,14,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Barbell Curl,,20.0,13,,,WARMUP_SET
+pull,2026-01-21 17:24:48,01:37:08,Barbell Curl,,37.5,11,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Barbell Curl,,37.5,8,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Barbell Curl,,37.5,7,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Barbell Curl,,37.5,6,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Hammer Curl,,10.0,15,,,WARMUP_SET
+pull,2026-01-21 17:24:48,01:37:08,Hammer Curl,,20.0,11,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Hammer Curl,,20.0,10,,,NORMAL_SET
+pull,2026-01-21 17:24:48,01:37:08,Hammer Curl,,20.0,9,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Full Squat,,55.0,12,,,WARMUP_SET
+legs,2026-01-23 18:28:35,01:25:32,Full Squat,,110.0,7,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Full Squat,,110.0,9,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Full Squat,,110.0,8,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Leg Press,,95.0,15,,,WARMUP_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Leg Press,,187.5,10,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Leg Press,,187.5,8,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Leg Press,,187.5,11,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Romanian Deadlift,,45.0,13,,,WARMUP_SET
+legs,2026-01-23 18:28:35,01:25:32,Romanian Deadlift,,87.5,10,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Romanian Deadlift,,87.5,9,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Romanian Deadlift,,87.5,7,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Romanian Deadlift,,87.5,6,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Leg Extension,,25.0,14,,,WARMUP_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Leg Extension,,52.5,11,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Leg Extension,,52.5,13,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Leg Extension,,52.5,11,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Lying Leg Curl,,22.5,15,,,WARMUP_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Lying Leg Curl,,45.0,11,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Lying Leg Curl,,45.0,10,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Lying Leg Curl,,45.0,11,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Calf Raise,,37.5,13,,,WARMUP_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Calf Raise,,75.0,13,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Calf Raise,,75.0,12,,,NORMAL_SET
+legs,2026-01-23 18:28:35,01:25:32,Lever Seated Calf Raise,,75.0,17,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Bench Press,,50.0,15,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Bench Press,,102.5,9,,,TOP_SET
+push,2026-01-24 17:53:39,01:14:51,Bench Press,,97.5,12,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Bench Press,,97.5,10,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Dumbbell Incline Bench Press,,17.5,13,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Dumbbell Incline Bench Press,,35.0,10,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Dumbbell Incline Bench Press,,35.0,9,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Dumbbell Incline Bench Press,,35.0,10,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Standing Fly,,10.0,15,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Standing Fly,,17.5,12,,,TOP_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Standing Fly,,17.5,15,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Standing Fly,,17.5,12,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lever Military Press,,35.0,13,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Lever Military Press,,67.5,9,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lever Military Press,,67.5,9,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lever Military Press,,67.5,7,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lateral Raise,,7.5,13,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Lateral Raise,,15.0,14,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lateral Raise,,15.0,14,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lateral Raise,,15.0,9,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lateral Raise,,15.0,13,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Triceps Pushdown,,20.0,13,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Triceps Pushdown,,40.0,12,,,TOP_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Triceps Pushdown,,37.5,10,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Cable Triceps Pushdown,,37.5,12,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lying Triceps Extension,,15.0,13,,,WARMUP_SET
+push,2026-01-24 17:53:39,01:14:51,Lying Triceps Extension,,27.5,10,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lying Triceps Extension,,27.5,9,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lying Triceps Extension,,27.5,10,,,NORMAL_SET
+push,2026-01-24 17:53:39,01:14:51,Lying Triceps Extension,,27.5,9,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Bent Over Row,,40.0,15,,,WARMUP_SET
+pull,2026-01-26 07:28:38,01:20:37,Bent Over Row,,87.5,6,,,TOP_SET
+pull,2026-01-26 07:28:38,01:20:37,Bent Over Row,,82.5,8,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Bent Over Row,,82.5,9,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Bent Over Row,,82.5,8,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Wide-Grip Lat Pulldown,,32.5,12,,,WARMUP_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Wide-Grip Lat Pulldown,,65.0,9,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Wide-Grip Lat Pulldown,,65.0,10,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Wide-Grip Lat Pulldown,,65.0,8,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Lever Seated Row,,30.0,12,,,WARMUP_SET
+pull,2026-01-26 07:28:38,01:20:37,Lever Seated Row,,65.0,11,,,TOP_SET
+pull,2026-01-26 07:28:38,01:20:37,Lever Seated Row,,62.5,10,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Lever Seated Row,,62.5,10,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Lever Seated Row,,62.5,6,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Standing Face Pull (with Rope),,12.5,14,,,WARMUP_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Standing Face Pull (with Rope),,25.0,13,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Standing Face Pull (with Rope),,25.0,15,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Cable Standing Face Pull (with Rope),,25.0,14,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Barbell Curl,,20.0,13,,,WARMUP_SET
+pull,2026-01-26 07:28:38,01:20:37,Barbell Curl,,37.5,8,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Barbell Curl,,37.5,10,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Barbell Curl,,37.5,10,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Hammer Curl,,10.0,12,,,WARMUP_SET
+pull,2026-01-26 07:28:38,01:20:37,Hammer Curl,,20.0,12,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Hammer Curl,,20.0,11,,,NORMAL_SET
+pull,2026-01-26 07:28:38,01:20:37,Hammer Curl,,20.0,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Bench Press,,45.0,15,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Bench Press,,92.5,6,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Bench Press,,92.5,12,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Bench Press,,92.5,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Dumbbell Incline Bench Press,,15.0,14,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Dumbbell Incline Bench Press,,32.5,8,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Dumbbell Incline Bench Press,,32.5,9,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Dumbbell Incline Bench Press,,32.5,8,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Dumbbell Incline Bench Press,,32.5,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Standing Fly,,10.0,13,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Standing Fly,,17.5,14,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Standing Fly,,17.5,13,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Standing Fly,,17.5,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lever Military Press,,35.0,13,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Lever Military Press,,67.5,9,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lever Military Press,,67.5,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lever Military Press,,67.5,6,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lateral Raise,,7.5,15,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Lateral Raise,,15.0,10,,,TOP_SET
+push,2026-01-26 08:33:30,01:12:30,Lateral Raise,,15.0,11,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lateral Raise,,15.0,11,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Triceps Pushdown,,20.0,12,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Triceps Pushdown,,42.5,10,,,TOP_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Triceps Pushdown,,40.0,14,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Triceps Pushdown,,40.0,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Cable Triceps Pushdown,,40.0,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lying Triceps Extension,,15.0,15,,,WARMUP_SET
+push,2026-01-26 08:33:30,01:12:30,Lying Triceps Extension,,27.5,10,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lying Triceps Extension,,27.5,11,,,NORMAL_SET
+push,2026-01-26 08:33:30,01:12:30,Lying Triceps Extension,,27.5,11,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Bent Over Row,,45.0,14,,,WARMUP_SET
+pull,2026-01-28 17:38:24,01:29:25,Bent Over Row,,87.5,9,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Bent Over Row,,87.5,8,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Bent Over Row,,87.5,9,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Wide-Grip Lat Pulldown,,35.0,13,,,WARMUP_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Wide-Grip Lat Pulldown,,67.5,8,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Wide-Grip Lat Pulldown,,67.5,8,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Wide-Grip Lat Pulldown,,67.5,8,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Lever Seated Row,,30.0,13,,,WARMUP_SET
+pull,2026-01-28 17:38:24,01:29:25,Lever Seated Row,,62.5,11,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Lever Seated Row,,62.5,9,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Lever Seated Row,,62.5,11,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Lever Seated Row,,62.5,9,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Standing Face Pull (with Rope),,15.0,15,,,WARMUP_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Standing Face Pull (with Rope),,27.5,13,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Standing Face Pull (with Rope),,27.5,15,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Standing Face Pull (with Rope),,27.5,13,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Cable Standing Face Pull (with Rope),,27.5,11,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Barbell Curl,,20.0,15,,,WARMUP_SET
+pull,2026-01-28 17:38:24,01:29:25,Barbell Curl,,40.0,8,,,TOP_SET
+pull,2026-01-28 17:38:24,01:29:25,Barbell Curl,,37.5,8,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Barbell Curl,,37.5,10,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Barbell Curl,,37.5,7,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Hammer Curl,,10.0,15,,,WARMUP_SET
+pull,2026-01-28 17:38:24,01:29:25,Hammer Curl,,17.5,12,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Hammer Curl,,17.5,11,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Hammer Curl,,17.5,11,,,NORMAL_SET
+pull,2026-01-28 17:38:24,01:29:25,Hammer Curl,,17.5,9,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Full Squat,,55.0,12,,,WARMUP_SET
+legs,2026-01-30 18:45:53,01:18:31,Full Squat,,110.0,7,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Full Squat,,110.0,6,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Full Squat,,110.0,8,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Leg Press,,95.0,15,,,WARMUP_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Leg Press,,187.5,11,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Leg Press,,187.5,8,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Leg Press,,187.5,11,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Leg Press,,187.5,6,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Romanian Deadlift,,42.5,14,,,WARMUP_SET
+legs,2026-01-30 18:45:53,01:18:31,Romanian Deadlift,,90.0,8,,,TOP_SET
+legs,2026-01-30 18:45:53,01:18:31,Romanian Deadlift,,85.0,9,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Romanian Deadlift,,85.0,9,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Romanian Deadlift,,85.0,6,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Leg Extension,,30.0,12,,,WARMUP_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Leg Extension,,62.5,15,,,TOP_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Leg Extension,,60.0,12,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Leg Extension,,60.0,9,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Leg Extension,,60.0,11,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Lying Leg Curl,,25.0,12,,,WARMUP_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Lying Leg Curl,,50.0,10,,,TOP_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Lying Leg Curl,,47.5,10,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Lying Leg Curl,,47.5,9,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Calf Raise,,40.0,14,,,WARMUP_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Calf Raise,,80.0,18,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Calf Raise,,80.0,14,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Calf Raise,,80.0,14,,,NORMAL_SET
+legs,2026-01-30 18:45:53,01:18:31,Lever Seated Calf Raise,,80.0,13,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Bench Press,,50.0,13,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Bench Press,,97.5,11,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Bench Press,,97.5,10,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Bench Press,,97.5,7,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Dumbbell Incline Bench Press,,17.5,12,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Dumbbell Incline Bench Press,,37.5,11,,,TOP_SET
+push,2026-01-31 07:36:22,01:24:17,Dumbbell Incline Bench Press,,35.0,10,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Dumbbell Incline Bench Press,,35.0,8,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Standing Fly,,10.0,13,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Standing Fly,,20.0,11,,,TOP_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Standing Fly,,20.0,11,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Standing Fly,,20.0,14,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lever Military Press,,32.5,13,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Lever Military Press,,65.0,8,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lever Military Press,,65.0,9,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lever Military Press,,65.0,8,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lever Military Press,,65.0,4,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lateral Raise,,7.5,12,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Lateral Raise,,15.0,14,,,TOP_SET
+push,2026-01-31 07:36:22,01:24:17,Lateral Raise,,15.0,15,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lateral Raise,,15.0,11,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Triceps Pushdown,,20.0,15,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Triceps Pushdown,,37.5,14,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Triceps Pushdown,,37.5,15,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Cable Triceps Pushdown,,37.5,9,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lying Triceps Extension,,15.0,15,,,WARMUP_SET
+push,2026-01-31 07:36:22,01:24:17,Lying Triceps Extension,,32.5,10,,,TOP_SET
+push,2026-01-31 07:36:22,01:24:17,Lying Triceps Extension,,30.0,12,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lying Triceps Extension,,30.0,10,,,NORMAL_SET
+push,2026-01-31 07:36:22,01:24:17,Lying Triceps Extension,,30.0,7,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Bent Over Row,,42.5,14,,,WARMUP_SET
+pull,2026-02-02 18:52:13,01:21:17,Bent Over Row,,85.0,10,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Bent Over Row,,85.0,10,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Bent Over Row,,85.0,8,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Wide-Grip Lat Pulldown,,35.0,12,,,WARMUP_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Wide-Grip Lat Pulldown,,70.0,8,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Wide-Grip Lat Pulldown,,70.0,11,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Wide-Grip Lat Pulldown,,70.0,7,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Lever Seated Row,,30.0,13,,,WARMUP_SET
+pull,2026-02-02 18:52:13,01:21:17,Lever Seated Row,,60.0,11,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Lever Seated Row,,60.0,11,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Lever Seated Row,,60.0,8,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Standing Face Pull (with Rope),,15.0,13,,,WARMUP_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Standing Face Pull (with Rope),,30.0,14,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Standing Face Pull (with Rope),,30.0,14,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Standing Face Pull (with Rope),,30.0,11,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Cable Standing Face Pull (with Rope),,30.0,12,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Barbell Curl,,20.0,14,,,WARMUP_SET
+pull,2026-02-02 18:52:13,01:21:17,Barbell Curl,,37.5,9,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Barbell Curl,,37.5,10,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Barbell Curl,,37.5,8,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Barbell Curl,,37.5,9,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Hammer Curl,,10.0,12,,,WARMUP_SET
+pull,2026-02-02 18:52:13,01:21:17,Hammer Curl,,20.0,10,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Hammer Curl,,20.0,10,,,NORMAL_SET
+pull,2026-02-02 18:52:13,01:21:17,Hammer Curl,,20.0,11,,,NORMAL_SET
